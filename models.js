@@ -39,8 +39,8 @@ const MODELS = [
   { id: "gpt-6.2-sol-long", name: "GPT-6.2 Sol (>272K)", provider: "OpenAI", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 0, output: 15.00 },
   // Google
   { id: "gemini-3.8-flash[^gemini-flash-promo]", name: "Gemini 3.8 Flash[^gemini-flash-promo]", provider: "Google", tier: "Versatile", input: 0.75, cached: 0.075, cacheWrite: 0, output: 3.75 },
-  { id: "gemini-4-argon[^gemini-4-argon-promo]", name: "Gemini 4 Argon[^gemini-4-argon-promo]", provider: "Google", tier: "Powerful", input: 2.00, cached: 0.10, cacheWrite: 0, output: 10.00 },
-  { id: "gemini-4-carbon[^gemini-4-carbon-promo]", name: "Gemini 4 Carbon[^gemini-4-carbon-promo]", provider: "Google", tier: "Powerful", input: 2.00, cached: 0.10, cacheWrite: 0, output: 10.00 },
+  { id: "gemini-4-argon", name: "Gemini 4 Argon", provider: "Google", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 0, output: 20.00 },
+  { id: "gemini-4-carbon", name: "Gemini 4 Carbon", provider: "Google", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 0, output: 20.00 },
   { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", provider: "Google", tier: "Versatile", input: 1.50, cached: 0.075, cacheWrite: 0, output: 7.50 },
   { id: "gemini-4-neon", name: "Gemini 4 Neon", provider: "Google", tier: "Versatile", input: 3.00, cached: 0.15, cacheWrite: 0, output: 15.00 },
   // Microsoft
