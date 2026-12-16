@@ -13,7 +13,6 @@ const MODELS = [
   { id: "opus-5.5", name: "Claude Opus 5.5", provider: "Anthropic", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 5.00, output: 20.00 },
   { id: "sonnet-5", name: "Claude Sonnet 5", provider: "Anthropic", tier: "Versatile", input: 2.00, cached: 0.20, cacheWrite: 2.50, output: 10.00 },
   { id: "sonnet-5.5", name: "Claude Sonnet 5.5", provider: "Anthropic", tier: "Versatile", input: 2.00, cached: 0.10, cacheWrite: 2.50, output: 10.00 },
-  { id: "fable-5", name: "Claude Fable 5", provider: "Anthropic", tier: "Powerful", input: 10.00, cached: 1.00, cacheWrite: 12.50, output: 50.00 },
   { id: "fable-5.1", name: "Claude Fable 5.1", provider: "Anthropic", tier: "Powerful", input: 10.00, cached: 0.25, cacheWrite: 12.50, output: 50.00 },
   { id: "fable-5.2", name: "Claude Fable 5.2", provider: "Anthropic", tier: "Powerful", input: 8.00, cached: 0.20, cacheWrite: 10.00, output: 40.00 },
   // OpenAI
@@ -40,8 +39,6 @@ const MODELS = [
   { id: "gpt-6.3-astra", name: "GPT-6.3 Astra (≤272K)", provider: "OpenAI", tier: "Powerful", input: 8.00, cached: 0.40, cacheWrite: 0, output: 40.00 },
   { id: "gpt-6.3-astra-long", name: "GPT-6.3 Astra (>272K)", provider: "OpenAI", tier: "Powerful", input: 16.00, cached: 0.80, cacheWrite: 0, output: 60.00 },
   // Google
-  { id: "gemini-3.8-flash[^gemini-flash-promo]", name: "Gemini 3.8 Flash[^gemini-flash-promo]", provider: "Google", tier: "Versatile", input: 0.75, cached: 0.075, cacheWrite: 0, output: 3.75 },
-  { id: "gemini-4-argon", name: "Gemini 4 Argon", provider: "Google", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 0, output: 20.00 },
   { id: "gemini-4-carbon", name: "Gemini 4 Carbon", provider: "Google", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 0, output: 20.00 },
   { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", provider: "Google", tier: "Versatile", input: 1.50, cached: 0.075, cacheWrite: 0, output: 7.50 },
   { id: "gemini-4-neon", name: "Gemini 4 Neon", provider: "Google", tier: "Versatile", input: 3.00, cached: 0.15, cacheWrite: 0, output: 15.00 },
@@ -52,8 +49,6 @@ const MODELS = [
   // xAI
   { id: "grok-4.5", name: "Grok 4.5 (≤200K)", provider: "xAI", tier: "Versatile", input: 2.00, cached: 0.50, cacheWrite: 0, output: 6.00 },
   { id: "grok-4.5-long", name: "Grok 4.5 (>200K)", provider: "xAI", tier: "Versatile", input: 4.00, cached: 1.00, cacheWrite: 0, output: 12.00 },
-  { id: "grok-4.6", name: "Grok 4.6 (≤200K)", provider: "xAI", tier: "Versatile", input: 2.00, cached: 0.50, cacheWrite: 0, output: 6.00 },
-  { id: "grok-4.6-long", name: "Grok 4.6 (>200K)", provider: "xAI", tier: "Versatile", input: 4.00, cached: 1.00, cacheWrite: 0, output: 12.00 },
   { id: "grok-4.7", name: "Grok 4.7 (≤200K)", provider: "xAI", tier: "Versatile", input: 2.00, cached: 0.50, cacheWrite: 0, output: 6.00 },
   { id: "grok-4.7-long", name: "Grok 4.7 (>200K)", provider: "xAI", tier: "Versatile", input: 4.00, cached: 1.00, cacheWrite: 0, output: 12.00 },
 ];
