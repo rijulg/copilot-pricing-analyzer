@@ -41,9 +41,9 @@ const MODELS = [
   // Google
   { id: "gemini-4-carbon", name: "Gemini 4 Carbon", provider: "Google", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 0, output: 20.00 },
   { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", provider: "Google", tier: "Versatile", input: 1.50, cached: 0.075, cacheWrite: 0, output: 7.50 },
+  { id: "gemini-helium", name: "Gemini Helium", provider: "Google", tier: "Versatile", input: 1.50, cached: 0.075, cacheWrite: 0, output: 7.50 },
   { id: "gemini-4-neon", name: "Gemini 4 Neon", provider: "Google", tier: "Versatile", input: 3.00, cached: 0.15, cacheWrite: 0, output: 15.00 },
   // Microsoft
-  { id: "mai-code-1.1-flash", name: "MAI-Code-1.1-Flash", provider: "Microsoft", tier: "Lightweight", input: 0.20, cached: 0.02, cacheWrite: 0, output: 1.20 },
   { id: "mai-code-2[^mai-code-2-promo]", name: "MAI Code 2[^mai-code-2-promo]", provider: "Microsoft", tier: "Powerful", input: 0.50, cached: 0.025, cacheWrite: 0, output: 2.50 },
   { id: "mai-code-2-flash[^mai-code-2-flash-promo]", name: "MAI Code 2 Flash[^mai-code-2-flash-promo]", provider: "Microsoft", tier: "Lightweight", input: 0.05, cached: 0.005, cacheWrite: 0, output: 0.25 },
   // xAI
