@@ -11,8 +11,10 @@ const MODELS = [
   { id: "sonnet-4.6", name: "Claude Sonnet 4.6", provider: "Anthropic", tier: "Versatile", input: 3.00, cached: 0.30, cacheWrite: 3.75, output: 15.00 },
   { id: "opus-4.8", name: "Claude Opus 4.8", provider: "Anthropic", tier: "Powerful", input: 5.00, cached: 0.50, cacheWrite: 6.25, output: 25.00 },
   { id: "opus-5.5", name: "Claude Opus 5.5", provider: "Anthropic", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 5.00, output: 20.00 },
+  { id: "opus-5.6", name: "Claude Opus 5.6", provider: "Anthropic", tier: "Powerful", input: 4.00, cached: 0.20, cacheWrite: 5.00, output: 20.00 },
   { id: "sonnet-5", name: "Claude Sonnet 5", provider: "Anthropic", tier: "Versatile", input: 2.00, cached: 0.20, cacheWrite: 2.50, output: 10.00 },
   { id: "sonnet-5.5", name: "Claude Sonnet 5.5", provider: "Anthropic", tier: "Versatile", input: 2.00, cached: 0.10, cacheWrite: 2.50, output: 10.00 },
+  { id: "sonnet-5.6", name: "Claude Sonnet 5.6", provider: "Anthropic", tier: "Versatile", input: 2.00, cached: 0.10, cacheWrite: 2.50, output: 10.00 },
   { id: "fable-5.1", name: "Claude Fable 5.1", provider: "Anthropic", tier: "Powerful", input: 10.00, cached: 0.25, cacheWrite: 12.50, output: 50.00 },
   { id: "fable-5.2", name: "Claude Fable 5.2", provider: "Anthropic", tier: "Powerful", input: 8.00, cached: 0.20, cacheWrite: 10.00, output: 40.00 },
   // OpenAI
